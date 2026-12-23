@@ -1,0 +1,1 @@
+# Agricultural-plant-diseases-prediction-model
